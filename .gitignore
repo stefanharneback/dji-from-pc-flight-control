@@ -1,0 +1,20 @@
+bin/
+obj/
+.vs/
+.idea/
+.vscode/
+TestResults/
+artifacts/
+
+# Android / Gradle
+.gradle/
+local.properties
+captures/
+*.iml
+build/
+apps/android-bridge/.idea/
+apps/android-bridge/app/build/
+
+# OS / tooling
+Thumbs.db
+Desktop.ini
